@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="146" viewBox="0 0 860 146" role="img" font-family="'Segoe UI',Roboto,-apple-system,Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#080C16"/>
+  <stop offset="0.5" stop-color="#0B1222"/>
+  <stop offset="1" stop-color="#060910"/>
+</linearGradient>
+<linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#A3E635" stop-opacity="0"/>
+  <stop offset="0.5" stop-color="#A3E635" stop-opacity="0.55"/>
+  <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.10"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<defs>
+  <clipPath id="card"><rect x="0.5" y="0.5" width="859" height="145" rx="14"/></clipPath>
+  <linearGradient id="runner" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#A3E635" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#A3E635" stop-opacity="1"/>
+    <stop offset="1" stop-color="#A3E635" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="859" height="145" rx="14" fill="url(#bg)" stroke="#A3E635" stroke-opacity="0.18"/><rect x="14" y="1" width="832" height="1.5" fill="url(#hair)"/>
+<g clip-path="url(#card)">
+  <rect x="0" y="0" width="860" height="2" fill="#A3E635" fill-opacity="0.16"/>
+  <rect x="-200" y="0" width="200" height="2.4" fill="url(#runner)">
+    <animate attributeName="x" values="-200;860;860" keyTimes="0;0.6;1" dur="4.4s"
+      begin="0.00s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<text x="26" y="36" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11" fill="#A3E635" fill-opacity="0.8"
+  letter-spacing="1.8">/ PROJECT 01</text>
+<text x="26" y="64" font-size="19" font-weight="700" fill="#E6EDF3">Alonzii — Bus Booking &amp; Management Ecosystem</text>
+<text x="26" y="87" font-size="13" fill="#8FA3B8">Admin portal, agency portal, Flutter scan app, AI chatbot and the backend behind all of them.</text>
+<g transform="translate(26.0,100)"><rect width="69.8" height="23" rx="11.5" fill="#0E1626" stroke="#22D3EE" stroke-opacity="0.20"/><text x="34.9" y="15.4" text-anchor="middle" font-size="11" fill="#B6C6D6">React.js</text></g><g transform="translate(102.8,100)"><rect width="63.2" height="23" rx="11.5" fill="#0E1626" stroke="#22D3EE" stroke-opacity="0.20"/><text x="31.6" y="15.4" text-anchor="middle" font-size="11" fill="#B6C6D6">Node.js</text></g><g transform="translate(173.0,100)"><rect width="83.0" height="23" rx="11.5" fill="#0E1626" stroke="#22D3EE" stroke-opacity="0.20"/><text x="41.5" y="15.4" text-anchor="middle" font-size="11" fill="#B6C6D6">Express.js</text></g><g transform="translate(263.0,100)"><rect width="63.2" height="23" rx="11.5" fill="#0E1626" stroke="#22D3EE" stroke-opacity="0.20"/><text x="31.6" y="15.4" text-anchor="middle" font-size="11" fill="#B6C6D6">MongoDB</text></g><g transform="translate(333.2,100)"><rect width="63.2" height="23" rx="11.5" fill="#0E1626" stroke="#22D3EE" stroke-opacity="0.20"/><text x="31.6" y="15.4" text-anchor="middle" font-size="11" fill="#B6C6D6">Flutter</text></g><g transform="translate(403.4,100)"><rect width="43.4" height="23" rx="11.5" fill="#0E1626" stroke="#22D3EE" stroke-opacity="0.20"/><text x="21.7" y="15.4" text-anchor="middle" font-size="11" fill="#B6C6D6">Dart</text></g><g transform="translate(453.8,100)"><rect width="76.4" height="23" rx="11.5" fill="#0E1626" stroke="#22D3EE" stroke-opacity="0.20"/><text x="38.2" y="15.4" text-anchor="middle" font-size="11" fill="#B6C6D6">LangChain</text></g>
+<g transform="translate(763.0,96)"><rect width="71.0" height="30" rx="15" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.40"/><text x="35.5" y="19.6" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#22D3EE">admin ↗</text></g><g transform="translate(674.6,96)"><rect width="78.4" height="30" rx="15" fill="#A3E635" fill-opacity="0.12" stroke="#A3E635" stroke-opacity="0.40"/><text x="39.2" y="19.6" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#A3E635">agency ↗</text></g>
+</svg>

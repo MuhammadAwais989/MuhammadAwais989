@@ -1,0 +1,177 @@
+{
+  "username": "MuhammadAwais989",
+  "name": "Muhammad Awais",
+  "roles": [
+    "MERN Stack Developer",
+    "AI & LLM Engineer",
+    "Flutter Developer"
+  ],
+  "tagline": "I build full-stack products, then teach them to talk.",
+  "about": [
+    "I build full-stack products end to end: React and Node on the web, Flutter on mobile, and conversational AI in between.",
+    "At TechOn Ventures that means booking ecosystems and payment platforms — REST APIs, authentication, role-based dashboards — and chatbots built with LangChain and LangGraph that let someone book a seat, check a wallet or track an order by typing one sentence.",
+    "Before that I spent a year teaching frontend development to students, which is still the fastest way I know to learn something properly."
+  ],
+  "headlines": [
+    "Full-stack web applications, end to end.",
+    "AI assistants that actually do the work.",
+    "Flutter apps wired to real backends.",
+    "Previously: frontend trainer, 100+ students."
+  ],
+  "location": "North Karachi, Pakistan",
+  "terminal": "npm run dev  --  mern + langchain + flutter",
+  "accent": "#A3E635",
+  "accent2": "#22D3EE",
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://muhammadawais-five.vercel.app/",
+      "icon": "globe"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/muhammad-awais-a7b316330/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/MuhammadAwais989",
+      "icon": "github"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:officialawais989@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Alonzii — Bus Booking & Management Ecosystem",
+      "desc": "Admin portal, agency portal, Flutter scan app, AI chatbot and the backend behind all of them.",
+      "tech": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Flutter",
+        "Dart",
+        "LangChain",
+        "LangGraph"
+      ],
+      "links": [
+        {
+          "label": "agency",
+          "url": "https://alonzii-agency-stag.vercel.app/"
+        },
+        {
+          "label": "admin",
+          "url": "https://alonzii-admin-stag.vercel.app/login"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Messages — AI Powered Booking Bot",
+      "desc": "Web chatbot that creates, edits and cancels taxi bookings through plain conversation.",
+      "tech": [
+        "LangChain",
+        "LangGraph",
+        "LangSmith",
+        "React.js",
+        "Node.js",
+        "MongoDB"
+      ],
+      "links": [
+        {
+          "label": "demo",
+          "url": "https://sm-bot-frontend.vercel.app/"
+        }
+      ]
+    },
+    {
+      "name": "InstaPay — Digital Payment Platform",
+      "desc": "User and admin portals for a payments platform: dashboards, transaction tables, QR scanning, reporting.",
+      "tech": [
+        "React.js",
+        "Vite.js",
+        "Redux Toolkit",
+        "TanStack Query",
+        "Axios",
+        "Material UI"
+      ],
+      "links": [
+        {
+          "label": "live",
+          "url": "https://my.insta-pay.ch/login"
+        }
+      ]
+    },
+    {
+      "name": "SkinCare Distributor — WhatsApp Bot & Admin Console",
+      "desc": "WhatsApp ordering bot for a US skincare distributor, plus a console for orders, stock and chat.",
+      "tech": [
+        "React.js",
+        "Vite.js",
+        "Node.js",
+        "MongoDB",
+        "WhatsApp API",
+        "Stripe",
+        "JWT",
+        "RBAC"
+      ],
+      "links": [
+        {
+          "label": "live",
+          "url": "https://chatbot-software.vercel.app/"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "Frontend": [
+      "React.js",
+      "Next.js",
+      "Vite",
+      "TypeScript",
+      "Redux Toolkit",
+      "React Query",
+      "Tailwind CSS",
+      "Material UI"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JWT",
+      "RBAC"
+    ],
+    "AI & LLM": [
+      "LangChain",
+      "LangGraph",
+      "LangSmith"
+    ],
+    "Data": [
+      "MongoDB",
+      "Atlas",
+      "Firebase",
+      "Supabase"
+    ],
+    "Mobile": [
+      "Flutter",
+      "Dart"
+    ],
+    "Ship": [
+      "Git",
+      "GitHub Actions",
+      "Vercel",
+      "Netlify",
+      "Postman"
+    ]
+  },
+  "facts": [
+    "TechOn Ventures",
+    "MERN + AI",
+    "Flutter",
+    "North Karachi, PK",
+    "Open to remote work"
+  ]
+}
